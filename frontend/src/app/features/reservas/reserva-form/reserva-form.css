@@ -1,0 +1,375 @@
+.page-header{
+    max-width:1200px;
+    margin:5.7rem auto 1.5rem auto;
+    margin-left: 19rem;
+}
+
+.page-header h1{
+    color:#0a3478;
+    font-size:2.2rem;
+    margin-bottom:.5rem;
+}
+
+.page-header p{
+    color:#6b7280;
+    font-size:1.1rem;
+}
+
+.reserva-container {
+    max-width: 1300px;
+    margin: 0 auto 2rem auto;
+
+    display: grid;
+    grid-template-columns: 690px 1fr;
+    gap: 30px;
+}
+
+.left-column{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+/* CODIGO INSERTADO */
+
+.sala-header{
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+}
+
+.sala-img{
+    width:330px;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    flex-shrink:0;
+}
+
+.sala-detalles{
+    flex:1;
+}
+
+.sala-detalles h3{
+    color:#0a3478;
+    margin-bottom:15px;
+}
+
+
+/* PANEL IZQUIERDO */
+
+.sala-info-card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    padding-bottom:0px;
+
+    box-shadow: 0 4px 18px rgba(0,0,0,.08);
+
+    height: fit-content;
+}
+
+.sala-info-card h2 {
+    color: #0a3478;
+    margin-bottom: 17px;
+    font-size: 1.5rem;
+}
+
+.sala-info-card h3 {
+    color: #0a3478;
+    font-size: 20px;
+    margin-bottom: 15px;
+    position: relative;
+    top: -16px;
+}
+
+.sala-info-card > *{
+    position: relative;
+    top: -23px;
+}
+
+.sala-info-card p {
+    color: #333;
+    margin-bottom: 12px;
+    line-height: 1.5;
+    position: relative;
+    top: -12px;
+}
+
+.reservas-card{
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 4px 18px rgba(0,0,0,.08);
+}
+
+.reservas-card h2{
+    color:#0a3478;
+    margin-bottom:15px;
+    font-size: 1.5rem;
+}
+
+.reservas-card > *{
+    position: relative;
+    top: -25px;
+}
+
+.fecha-seleccionada{
+    margin-bottom:15px;
+    font-weight:600;
+}
+
+.reservas-card table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.reservas-card th,
+.reservas-card td{
+    border:1px solid #e5e7eb;
+    padding:10px;
+    text-align:center;
+}
+
+.reservas-card th{
+    background:#f8fafc;
+}
+
+.total-reservas{
+    margin-top:15px;
+    font-weight:600;
+}
+
+/* PANEL DERECHO */
+
+.reserva-form-card {
+    background: white;
+    border-radius: 18px;
+    padding-top: 0px;
+    padding-right: 35px;
+    padding-bottom: 35px;
+    padding-left: 35px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.08);
+}
+
+.reserva-form-card h2 {
+    color: #0a3478;
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+}
+
+/* FORMULARIO */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: 600;
+
+    color: #0a3478;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #0a3478;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* MENSAJES */
+
+.error {
+    color: #dc2626;
+    font-size: .85rem;
+    margin-top: 5px;
+}
+
+.error-msg {
+    background: #fef2f2;
+    color: #991b1b;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    margin-bottom: 15px;
+}
+
+.success-msg {
+    background: #d1fae5;
+    color: #065f46;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    margin-bottom: 15px;
+}
+
+.info-jwt {
+    background: #eef4ff;
+
+    color: #1e40af;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    border-left: 4px solid #3b82f6;
+
+    margin-bottom: 20px;
+
+    font-size: .9rem;
+}
+
+/* BOTÓN */
+
+.btn-submit {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #003b99;
+
+    color: white;
+
+    font-size: 1rem;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.btn-submit:hover {
+    background: #0a3478;
+}
+
+.btn-submit:disabled {
+    background: #93c5fd;
+    cursor: not-allowed;
+}
+
+/* CSS para los iconos de los titulos */
+
+.card-title{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    color:#0a3478;
+    font-size:1.8rem;
+    margin-bottom:20px;
+}
+
+.card-title i{
+    font-size:1.3rem;
+    position: relative;
+    top: -0px;
+}
+
+.sala-detalles p{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.sala-detalles i{
+    color:#111827;
+    font-size:1rem;
+}
+
+input[readonly]{
+    background:#f8fafc;
+    font-weight:600;
+    color:#374151;
+    cursor:not-allowed;
+}
+
+/* CSS MENSAJE AL CREAR RESERVA O EDITAR */
+.mensaje-exito {
+    display: block;
+
+    background: #d1fae5;
+
+    color: #065f46;
+
+    padding: 5px;
+
+    border-radius: 8px;
+
+    border-left: 5px solid #10b981;
+
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+    font-weight: 600;
+
+    text-align: center;
+    position:relative;
+    top:20px;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1024px) {
+
+    .reserva-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .row {
+        flex-direction: column;
+    }
+
+    .reserva-form-card,
+    .sala-info-card {
+        padding: 20px;
+    }
+
+}

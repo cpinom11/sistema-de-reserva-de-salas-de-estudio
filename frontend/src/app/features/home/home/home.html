@@ -1,0 +1,187 @@
+<main class="home-main">
+  <!-- Hero Section -->
+<section class="hero">
+
+
+  <div class="overlay">
+
+    <div class="hero-content">
+
+      <h1>
+        Reserva tu sala <br>
+        de estudio
+      </h1>
+
+      <p>
+        Encuentra y reserva salas de estudio de
+        forma rápida, fácil y segura.
+      </p>
+
+      <a routerLink="/salas" class="btn-salas">
+        Ver Salas Disponibles
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- Main Content -->
+  <div class="home-container">
+    <!-- Avisos Section -->
+    <div class="avisos-card">
+
+      <div class="avisos-header">
+        <i class="bi bi-megaphone-fill"></i>
+        <h3>Avisos importantes</h3>
+      </div>
+
+      <div class="aviso-item">
+        <div class="aviso-icon horario">
+          <i class="bi bi-clock"></i>
+        </div>
+
+        <div>
+          <h4>Horario de biblioteca</h4>
+          <p>Lun-Vie: 08:00 - 22:00</p>
+          <p>Sáb: 09:00 - 18:00</p>
+        </div>
+      </div>
+
+      <div class="aviso-item">
+        <div class="aviso-icon mantencion">
+          <i class="bi bi-tools"></i>
+        </div>
+
+        <div>
+          <h4>Mantención programada</h4>
+          <p>Algunas salas podrían no estar disponibles el sábado.</p>
+        </div>
+      </div>
+
+      <div class="aviso-item">
+        <div class="aviso-icon nuevas">
+          <i class="bi bi-megaphone"></i>
+        </div>
+
+        <div>
+          <h4>Nuevas salas disponibles</h4>
+          <p>Se habilitaron nuevas salas en el edificio central.</p>
+        </div>
+      </div>
+
+      <div class="aviso-item">
+        <div class="aviso-icon reserva">
+          <i class="bi bi-calendar-check"></i>
+        </div>
+
+        <div>
+          <h4>Recuerda tu reserva</h4>
+          <p>Puedes modificar o cancelar tu reserva.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Salas Destacadas Section -->
+    <section class="salas-section">
+      <div class="salas-container">
+        <header class="salas-header">
+        <h2>
+          <i class="bi bi-star-fill"></i>
+          Salas Destacadas
+        </h2>
+        <a routerLink="/salas" class="link-all">Ver todas</a>
+      </header>
+
+      <div class="salas-grid">
+        <article class="sala-card">
+          <div class="sala-image">
+            <img src="/salas/sala101.png" alt="Sala A101">
+          </div>
+          <div class="sala-content">
+            <h3>Sala A101</h3>
+            <div class="sala-info">
+              <p>
+                <i class="bi bi-people"></i>
+                <strong>Capacidad:</strong> 4 personas
+              </p>
+
+              <p>
+                <i class="bi bi-geo-alt"></i>
+                 Edificio Central, Piso 1
+              </p>
+            </div>
+            <button class="btn-secondary" routerLink="/salas">Ver más</button>
+          </div>
+        </article>
+
+        <article class="sala-card">
+          <div class="sala-image">
+            <img src="/salas/sala202.png" alt="Sala B302">
+          </div>
+          <div class="sala-content">
+            <h3>Sala B302</h3>
+            <div class="sala-info">
+              <p>
+                <i class="bi bi-people"></i>
+                <strong>Capacidad:</strong> 8 personas
+              </p>
+
+              <p>
+                <i class="bi bi-geo-alt"></i>
+                 Edificio Central, Piso 2
+              </p>
+            </div>
+            <button class="btn-secondary" routerLink="/salas">Ver más</button>
+          </div>
+        </article>
+
+        <article class="sala-card">
+          <div class="sala-image">
+            <img src="/salas/sala303.png" alt="Sala C303">
+          </div>
+          <div class="sala-content">
+            <h3>Sala C303</h3>
+            <div class="sala-info">
+              <p>
+                <i class="bi bi-people"></i>
+                <strong>Capacidad:</strong> 10 personas
+              </p>
+
+              <p>
+                <i class="bi bi-geo-alt"></i>
+                 Edificio Central, Piso 3
+              </p>
+            </div>
+            <button class="btn-secondary" routerLink="/salas">Ver más</button>
+          </div>
+        </article>
+
+        <article class="sala-card">
+          <div class="sala-image">
+            <img src="/salas/sala404.png" alt="Sala D404">
+          </div>
+          <div class="sala-content">
+            <h3>Sala D404</h3>
+            <div class="sala-info">
+              <p>
+                <i class="bi bi-people"></i>
+                <strong>Capacidad:</strong> 12 personas
+              </p>
+
+              <p>
+                <i class="bi bi-geo-alt"></i>
+                 Edificio Norte, Piso 4
+              </p>
+            </div>
+            <button class="btn-secondary" routerLink="/salas">Ver más</button>
+          </div>
+        </article>
+      </div>
+      </div>
+
+    </section>
+  </div>
+</main>

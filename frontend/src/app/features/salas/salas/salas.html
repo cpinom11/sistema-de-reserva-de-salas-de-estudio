@@ -1,0 +1,86 @@
+<div class="salas-wrapper">
+  <section class="salas-container">
+    <h1>Salas de Estudio</h1>
+    <p>Encuentra y reserva la sala que mejor se adapte a tus necesidades.</p>
+
+    <div class="barra-superior">
+      <div class="busqueda-card">
+        <div class="buscar">
+          <label for="buscarSala">Buscar sala</label>
+          <input
+            id="buscarSala"
+            type="text"
+            placeholder="Ej: Sala A101"
+            [(ngModel)]="textoBusqueda"
+            (input)="filtrarSalas()">
+        </div>
+      </div>
+
+      <div class="filtros-card">
+        <div class="filtros">
+          <div class="titulo-filtros">
+            <h3>Filtros</h3>
+          </div>
+
+          <div class="categoria">
+            <label for="categoriaSala">Capacidad</label>
+            <select
+              id="categoriaSala"
+              [(ngModel)]="capacidadSeleccionada">
+              <option value="">Todas</option>
+              <option value="4">Hasta 4 personas</option>
+              <option value="8">Hasta 8 personas</option>
+              <option value="9">Más de 8 personas</option>
+            </select>
+          </div>
+
+          <div class="fecha">
+            <label for="fechaSala">Fecha (día de consulta)</label>
+            <input
+              type="date"
+              id="fechaSala"
+              [(ngModel)]="fechaSeleccionada">
+          </div>
+
+          <div class="ordenar">
+            <label for="ordenarSala">Ordenar por</label>
+            <select
+              id="ordenarSala"
+              [(ngModel)]="ordenSeleccionado">
+              <option value="nombre">Nombre (A-Z)</option>
+              <option value="capacidad">Capacidad</option>
+            </select>
+          </div>
+
+          <div class="btn-buscar">
+            <button (click)="filtrarSalas()">
+              <i class="bi bi-search"></i> Buscar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="error()" class="error-msg">
+      <i class="bi bi-exclamation-triangle-fill"></i>
+      {{ error() }}
+    </div>
+
+    <div *ngIf="cargando()" class="cargando-msg">
+      Cargando salas disponibles...
+    </div>
+
+    <div class="salas-grid" *ngIf="!cargando() && !error()">
+      <app-sala-card
+        *ngFor="let sala of salasFiltradas"
+        [nombre]="sala.nombreSala"
+        [capacidad]="sala.capacidad"
+        [ubicacion]="'Piso ' + sala.piso"
+        horario="08:00 - 22:00 hrs"
+        [imagen]="obtenerImagen(sala.codigoSala)"
+        (reservar)="irAReservar(sala.id)">
+      </app-sala-card>
+    </div>
+  </section>
+</div>
+
